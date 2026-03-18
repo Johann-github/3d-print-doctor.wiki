@@ -24,8 +24,9 @@ for using and extending the skill.
 - [Supported Slicers](Supported-Slicers)
 
 ### Contributing
-- [Contributing Guide](../CONTRIBUTING.md)
-- [Changelog](../CHANGELOG.md)
+- [Contributing Guide](https://github.com/Johann-github/3d-print-doctor/wiki/Contributing)
+
+- [Changelog](https://github.com/Johann-github/3d-print-doctor/wiki/Changelog)
 
 ---
 
