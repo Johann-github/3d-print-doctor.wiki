@@ -25,7 +25,6 @@ for using and extending the skill.
 
 ### Contributing
 - [Contributing Guide](https://github.com/Johann-github/3d-print-doctor/wiki/Contributing)
-
 - [Changelog](https://github.com/Johann-github/3d-print-doctor/wiki/Changelog)
 
 ---
